@@ -22,20 +22,21 @@
 <main>
   <h1>Privacy Policy</h1>
   <p class="meta"><strong>No Nonsense PDF Tools</strong><br>
-    Effective 15 August 2026 · Ounce Studio ·
-    <a href="mailto:getouncestudio@gmail.com">getouncestudio@gmail.com</a></p>
+    Effective 15 August 2026 · Ounce Studio, an independent developer based in
+    India · <a href="mailto:getouncestudio@gmail.com">getouncestudio@gmail.com</a></p>
 
   <p>This policy explains how No Nonsense PDF Tools (the “app”) accesses, uses,
     stores, and shares information. It applies to the Android app published by
-    Ounce Studio.</p>
+    Ounce Studio. The app does not require or provide user accounts.</p>
 
   <h2>The short version</h2>
   <p class="summary">PDF and image processing, including OCR, happens on your
     device. Ounce Studio does not operate a document-processing server and does
     not receive your files, images, recognised text, signatures, or passwords.
-    Internet access is used for purchases, purchase restoration, and app update
-    checks. A file is transferred to another service only when you explicitly
-    choose an action such as Share or Save to cloud.</p>
+    Limited app, device, purchase, network, and diagnostic information is
+    processed by the services described below. A file is transferred to another
+    app or storage provider only when you explicitly choose an action such as
+    Share or Save to cloud.</p>
 
   <h2>Information the app accesses</h2>
   <p>The app accesses only files and images you choose through Android’s file or
@@ -59,33 +60,70 @@
   <p>Passwords are held temporarily in app memory and passed to the native PDF
     engine to open or protect the selected document. Ounce Studio does not
     receive or store them on a server. Opening an encrypted PDF for editing can
-    create a temporary unencrypted working copy in private app storage; saved
-    unlocked results are no longer password protected.</p>
+    create an unencrypted working copy in private app storage; saved unlocked
+    results are no longer password protected.</p>
 
-  <h2>Network services and data sharing</h2>
-  <p>The app does not send document content to Ounce Studio or to a cloud
-    processing service. It can use the following network services:</p>
+  <h2>Network services, recipients, and data sharing</h2>
+  <p>The app does not send PDF, image, recognised-text, signature, or password
+    content to Ounce Studio or to a cloud document-processing service. It can
+    use the following services:</p>
   <ul>
-    <li><strong>Google Play and RevenueCat:</strong> to display purchase
-      information, complete a one-time Pro purchase, verify entitlement, and
-      restore a purchase. These providers may process purchase, app, device,
-      network, and diagnostic data under their own privacy policies. The app
-      does not receive your payment-card details.</li>
+    <li><strong>Google ML Kit:</strong> provides on-device text recognition.
+      Google states that ML Kit does not send feature input or output content to
+      its servers. Its Android SDKs can send diagnostic and usage metrics to
+      Google, including device and app information, a per-installation
+      identifier for bundled features, performance measurements, API
+      configuration, input and output sizes, feature versions, event types, and
+      error codes. Google states that this information is encrypted in transit
+      and is not shared with third parties.</li>
+    <li><strong>Google Play and RevenueCat:</strong> display purchase
+      information, complete the one-time Pro purchase, verify entitlement, and
+      restore purchases. RevenueCat creates an anonymous App User ID because the
+      app has no account system. These providers may process that identifier,
+      product and entitlement information, purchase or receipt data, and app,
+      device, network, and diagnostic data. The app and Ounce Studio do not
+      receive your payment-card details.</li>
     <li><strong>Update check:</strong> when configured, the app requests a small
-      update-status file. The host can receive ordinary request information such
-      as an IP address, timestamp, and user agent. No PDF or document content is
+      update-status file. Its host can receive ordinary request information such
+      as an IP address, timestamp, and user agent. No document content is
       included.</li>
+    <li><strong>GitHub Pages and Gmail:</strong> GitHub hosts this policy and can
+      receive ordinary web-request information when you visit it. If you email
+      Ounce Studio, Google processes your email address, message, attachments,
+      and related metadata to deliver and store the correspondence.</li>
     <li><strong>A destination you choose:</strong> Share, Open, and Save to cloud
       hand the selected output to the app or storage provider you choose. After
       that action, the recipient’s privacy policy and retention rules apply.</li>
   </ul>
-  <p>The app contains no advertising SDK and no behavioural analytics. Firebase
-    Analytics and ML Kit telemetry collection are disabled in the Android
-    configuration. Google Play may separately provide Ounce Studio with
-    aggregate store, crash, and Android-vitals information under Google’s terms.</p>
-  <p>For provider information, see the
-    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
-    <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</p>
+  <p>The app contains no advertising SDK. Ounce Studio does not use behavioural
+    advertising or operate its own in-app analytics service. Google Play may
+    separately provide Ounce Studio with aggregate store, crash, and
+    Android-vitals information under Google’s terms.</p>
+  <p>For more information, see the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
+    <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android data disclosure</a>,
+    <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>,
+    and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+  <p>Ounce Studio does not sell your personal information.</p>
+
+  <h2>Purposes and legal bases</h2>
+  <p>Ounce Studio and the providers above process limited information to provide
+    the tools you request, complete and restore purchases, maintain security and
+    reliability, check for app updates, host this policy, and answer support or
+    privacy messages.</p>
+  <p>Where EU or EEA data-protection law applies, the legal bases are:</p>
+  <ul>
+    <li>performance of a contract or steps you request before entering one, for
+      app functions and purchases;</li>
+    <li>compliance with legal obligations, where purchase or transaction records
+      must be kept;</li>
+    <li>legitimate interests in providing, securing, diagnosing, and improving
+      the app and its supporting services, including the limited ML Kit
+      diagnostic metrics described above; and</li>
+    <li>consent, where you voluntarily provide optional information or consent
+      is otherwise required. You may withdraw consent at any time without
+      affecting earlier lawful processing.</li>
+  </ul>
 
   <h2>Permissions</h2>
   <p>The app may request access to photos so you can select images. It uses
@@ -94,29 +132,58 @@
     contacts, microphone, or camera.</p>
 
   <h2>Retention and deletion</h2>
-  <p>Imported working copies and generated results remain in the app’s private
-    storage until you delete them in the app, clear the app’s storage, or
-    uninstall the app. Temporary and abandoned working files are removed on a
-    best-effort basis. Files you export or share are controlled by the
-    destination you chose and are not deleted when you remove the app’s private
-    copy.</p>
-  <p>The app has no user accounts and Ounce Studio does not hold a server-side
-    copy of your documents to delete. You can delete a recent document through
-    its menu. You can erase all local app data through Android Settings or by
-    uninstalling the app. For questions or a privacy request concerning
-    purchase-related data, contact us at the address above; the relevant store
-    or purchase provider may also need to act on the request.</p>
+  <p>The app keeps up to 12 entries in its Recent list. Removing an item that is
+    still shown in Recent deletes the app-private file referenced by that entry.
+    When an older entry falls off the list, however, its underlying file is not
+    necessarily deleted. Generated results, decrypted working copies,
+    interrupted OCR files, and other temporary or abandoned files can also
+    remain in private app storage. The app attempts to remove some scratch and
+    draft files, but it does not currently perform a complete automatic purge.</p>
+  <p>To reliably erase all app-private documents and working files, use Android
+    Settings to <strong>Clear storage</strong> for the app or uninstall it. Files
+    you exported or shared are controlled by the destination you chose and are
+    not deleted when you clear or uninstall the app.</p>
+  <p>Ounce Studio does not hold a server-side copy of your documents.
+    Provider-held diagnostic and purchase records are retained under each
+    provider’s policy and as needed for purchase administration, security,
+    legal compliance, and dispute resolution. Support and privacy
+    correspondence is retained only as long as reasonably necessary to answer
+    the request and meet applicable legal or security obligations. To request
+    deletion of information controlled by Ounce Studio, email the address above.
+    Google Play, RevenueCat, Google, or GitHub may need to handle requests
+    concerning information they control.</p>
+
+  <h2>International data transfers</h2>
+  <p>Ounce Studio is based in India. Google, RevenueCat, and GitHub may process
+    the limited information described above in India, the United States, or
+    other countries outside your own, including outside the EEA. Privacy
+    protections can differ between countries. Those providers describe their
+    applicable transfer safeguards in their privacy notices and terms.</p>
+
+  <h2>Your privacy rights</h2>
+  <p>Depending on where you live, you may have rights to request access,
+    correction, deletion, restriction, or portability of personal data; to
+    object to certain processing; and to withdraw consent. You may also complain
+    to your local data protection or supervisory authority.</p>
+  <p>Because Ounce Studio never receives your documents, most document-related
+    rights are exercised directly on your device using the app or Android
+    Settings. For information Ounce Studio controls, email
+    <a href="mailto:getouncestudio@gmail.com">getouncestudio@gmail.com</a>. We
+    may need enough information to verify and respond to your request. The app
+    does not use automated decision-making or profiling that produces legal or
+    similarly significant effects.</p>
 
   <h2>Security</h2>
-  <p>Local files are protected by Android’s application sandbox. Data sent to
-    Google Play, RevenueCat, an update host, or a destination you explicitly
-    select uses the security provided by Android and that service. No storage or
-    transfer method can be guaranteed completely secure.</p>
+  <p>Local files are protected by Android’s application sandbox, and backup and
+    device transfer are disabled for app-private storage. Network information is
+    protected by Android and the relevant provider’s transport security. No
+    storage or transfer method can be guaranteed completely secure.</p>
 
   <h2>Children</h2>
   <p>The app is a general-purpose document utility and is not directed to
     children. Ounce Studio does not knowingly collect children’s document
-    content.</p>
+    content. If you believe a child has sent personal information to Ounce
+    Studio, contact us so we can review and delete it where appropriate.</p>
 
   <h2>Changes to this policy</h2>
   <p>We may update this policy when the app’s data practices change. The
@@ -125,7 +192,8 @@
     listing.</p>
 
   <h2>Contact</h2>
-  <p>For privacy questions, contact Ounce Studio at
+  <p>Ounce Studio is the data controller for personal data whose purposes it
+    determines. For privacy questions or requests, contact
     <a href="mailto:getouncestudio@gmail.com">getouncestudio@gmail.com</a>.</p>
 </main>
 </body>
