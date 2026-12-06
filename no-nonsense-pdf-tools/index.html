@@ -68,7 +68,8 @@
     content to Ounce Studio or to a cloud document-processing service. It can
     use the following services:</p>
   <ul>
-    <li><strong>Google ML Kit:</strong> provides on-device text recognition.
+    <li><strong>Google ML Kit:</strong> provides on-device text recognition and
+      document scanning.
       Google states that ML Kit does not send feature input or output content to
       its servers. Its Android SDKs can send diagnostic and usage metrics to
       Google, including device and app information, a per-installation
@@ -126,10 +127,13 @@
   </ul>
 
   <h2>Permissions</h2>
-  <p>The app may request access to photos so you can select images. It uses
-    Android’s system pickers for documents and export destinations, and
-    vibration for haptic feedback. It does not request access to your location,
-    contacts, microphone, or camera.</p>
+  <p>The app does not request access to your photos. Images are chosen in
+    Android’s photo picker, which gives the app only the images you select. It
+    uses Android’s system pickers for documents and export destinations, and
+    vibration for haptic feedback. It does not request access to your location, contacts, microphone, or camera. Scanning opens Google’s document scanner,
+    which runs inside Google Play services and uses the camera there; the app
+    itself holds no camera permission, and the scanned pages are returned only
+    to this app on your device.</p>
 
   <h2>Retention and deletion</h2>
   <p>The app keeps up to 12 entries in its Recent list. Removing an item that is
