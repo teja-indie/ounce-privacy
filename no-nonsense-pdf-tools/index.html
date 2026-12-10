@@ -22,7 +22,7 @@
 <main>
   <h1>Privacy Policy</h1>
   <p class="meta"><strong>No Nonsense PDF Tools</strong><br>
-    Effective 15 August 2026 · Ounce Studio, an independent developer based in
+    Effective 10 December 2026 · Ounce Studio, an independent developer based in
     India · <a href="mailto:getouncestudio@gmail.com">getouncestudio@gmail.com</a></p>
 
   <p>This policy explains how No Nonsense PDF Tools (the “app”) accesses, uses,
@@ -47,8 +47,8 @@
     <li>images and page thumbnails;</li>
     <li>text recognised from printed documents;</li>
     <li>signatures you draw and passwords you enter; and</li>
-    <li>locally stored recent-document details, purchase entitlement, and
-      free-use count.</li>
+    <li>a signature you choose to save, the list of files in History, purchase
+      entitlement, and free-use count, all stored on your device.</li>
   </ul>
   <p>These materials are used only to provide the feature you requested.</p>
 
@@ -56,7 +56,8 @@
   <p>Document transformations and OCR run locally. Working copies, results, OCR
     output, thumbnails, and app state are stored in the app’s private storage.
     Android cloud backup and device-to-device transfer are disabled for that
-    storage.</p>
+    storage. A signature you save is kept there too, so you draw it only once;
+    <strong>Forget my saved signature</strong> deletes it.</p>
   <p>Passwords are held temporarily in app memory and passed to the native PDF
     engine to open or protect the selected document. Ounce Studio does not
     receive or store them on a server. Opening an encrypted PDF for editing can
@@ -84,10 +85,11 @@
       product and entitlement information, purchase or receipt data, and app,
       device, network, and diagnostic data. The app and Ounce Studio do not
       receive your payment-card details.</li>
-    <li><strong>Update check:</strong> when configured, the app requests a small
-      update-status file. Its host can receive ordinary request information such
-      as an IP address, timestamp, and user agent. No document content is
-      included.</li>
+    <li><strong>Update check:</strong> the app can request a small file that says
+      whether an update is required. It is switched off in the current version.
+      If it is switched on, the file’s host can receive ordinary request
+      information such as an IP address, timestamp, and user agent. No document
+      content is included.</li>
     <li><strong>GitHub Pages and Gmail:</strong> GitHub hosts this policy and can
       receive ordinary web-request information when you visit it. If you email
       Ounce Studio, Google processes your email address, message, attachments,
@@ -136,17 +138,25 @@
     to this app on your device.</p>
 
   <h2>Retention and deletion</h2>
-  <p>The app keeps up to 12 entries in its Recent list. Removing an item that is
-    still shown in Recent deletes the app-private file referenced by that entry.
-    When an older entry falls off the list, however, its underlying file is not
-    necessarily deleted. Generated results, decrypted working copies,
-    interrupted OCR files, and other temporary or abandoned files can also
-    remain in private app storage. The app attempts to remove some scratch and
-    draft files, but it does not currently perform a complete automatic purge.</p>
-  <p>To reliably erase all app-private documents and working files, use Android
-    Settings to <strong>Clear storage</strong> for the app or uninstall it. Files
-    you exported or shared are controlled by the destination you chose and are
-    not deleted when you clear or uninstall the app.</p>
+  <p>History lists every file the app made or opened, and keeps it until you
+    delete it there. Deleting a file in History removes the app’s own copy; a
+    file you opened from elsewhere on your phone stays where it was. Each time
+    the app starts, it deletes leftovers that History does not list, such as
+    cancelled or unfinished results and the working images used by OCR and the
+    image tools. The file and photo pickers and the document scanner can also
+    leave temporary copies in the app’s cache, which Android clears when the
+    phone needs space. A saved signature stays until you tap <strong>Forget my
+    saved signature</strong>.</p>
+  <p>To erase everything the app holds at once, use Android Settings to
+    <strong>Clear storage</strong> for the app, or uninstall it. Files you saved,
+    exported or shared are controlled by the destination you chose and are not
+    deleted when you clear or uninstall the app.</p>
+  <p>One number can outlast an uninstall: how many free uses you have used. The
+    app asks Google Play services to keep it on your phone (Block Store), so
+    that reinstalling does not reset the free allowance. Android keeps it after
+    an uninstall only while the phone’s Google backup is on, and Clear storage
+    removes it. It is a single count; the app asks for it not to be copied to
+    the cloud, and it is never sent to Ounce Studio.</p>
   <p>Ounce Studio does not hold a server-side copy of your documents.
     Provider-held diagnostic and purchase records are retained under each
     provider’s policy and as needed for purchase administration, security,
